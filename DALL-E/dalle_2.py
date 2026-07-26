@@ -26,6 +26,6 @@ def dalle_3_w_prompt_choice(query: str, basic_prompt=False):
 
 
 dalle_3_w_prompt_choice(
-    "water drop of first rain shining as sun rays passing throung it just as it touching the leaf of tree at the side of lake with green water.",
+    "",
     basic_prompt=False,
 )
